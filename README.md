@@ -11,6 +11,14 @@
 2. Open a terminal in the project folder and run `flutter pub get`.
 3. Start an Android or iOS emulator and run `flutter run`.
 
+## Screenshots
+
+![Home Screen](screenshots/photo1.png)
+![Meal Detail Screen](screenshots/photo3.png)
+![Recipe Screen](screenshots/photo4.png)
+![Search Screen](screenshots/photo2.png)
+![Favorites Screen](screenshots/photo5.png)
+
 ## Optional Extensions Implemented
 
 - None

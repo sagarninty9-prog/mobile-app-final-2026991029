@@ -1,7 +1,7 @@
 # SavoryTrail
 
 - **Student Name:** Sagar Bhusal
-- **Student ID:** 20260000
+- **Student ID:** 2026991029
 - **App Name:** SavoryTrail
 - **Flutter Version:** Flutter 3.47.9 • channel stable
 
